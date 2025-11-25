@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'package:flutter_app_navigation/page_infos.dart';
+
 class PageAccueil extends StatefulWidget {
   const PageAccueil({super.key});
 
@@ -18,6 +20,23 @@ appBar: AppBar(title: Text("Page d'accueil")),
  mainAxisAlignment: MainAxisAlignment.center,
  children: [
  Text("Bienvenue sur la page d'accueil !"),
+
+ //le button pour appilquer aller a la page de infos
+ ElevatedButton(
+onPressed: () {
+Navigator.push(
+context,
+MaterialPageRoute(builder: (context) => PageInfos()),
+);
+},
+child: Text("Allez à la page Infos"),
+),
+
+
+
+
+ 
+ 
  ],
  ),
  ),

@@ -18,6 +18,9 @@ appBar: AppBar(title: Text("Page d’infos")),
  mainAxisAlignment: MainAxisAlignment.center,
  children: [
  Text("Bienvenue sur la page la page Infos !"),
+
+  //le button pour appilquer retourner a la page precedent Main
+
  ElevatedButton(
 onPressed: () {
 Navigator.pop(context);
