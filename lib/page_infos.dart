@@ -18,6 +18,13 @@ appBar: AppBar(title: Text("Page d’infos")),
  mainAxisAlignment: MainAxisAlignment.center,
  children: [
  Text("Bienvenue sur la page la page Infos !"),
+ ElevatedButton(
+onPressed: () {
+Navigator.pop(context);
+},
+child: Text("Page précédente"),
+),
+
  ],
  ),
  ),
