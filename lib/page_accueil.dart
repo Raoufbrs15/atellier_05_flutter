@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'package:flutter_app_navigation/page_infos.dart';
+import 'package:flutter_app_navigation/page_profil.dart';
 
 class PageAccueil extends StatefulWidget {
   const PageAccueil({super.key});
@@ -30,6 +31,16 @@ MaterialPageRoute(builder: (context) => PageInfos()),
 );
 },
 child: Text("Allez à la page Infos"),
+),
+//le button pour appilquer aller a la page de profil
+ElevatedButton(
+onPressed: () {
+Navigator.push(
+context,
+MaterialPageRoute(builder: (context) => PageProfil()),
+);
+},
+child: Text("Allez à la page PROFILS"),
 ),
 
 
